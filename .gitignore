@@ -58,6 +58,38 @@ temp/
 colab_package_optimized/
 *.zip
 
+# Training data (large datasets)
+data_set/
+dataset_cache/
+input_images/
+processed_poses/
+selected_poses/
+pose_references/
+lora_references/
+
+# Test files
+test_*.png
+debug_*.png
+*_test_output.png
+*_output.png
+
+# IP Adapter
+ip_adapter/
+
+# Archive files
+archive/
+
+# Old versions
+colab_package/
+main_new.py
+ui_components.py
+image_pipeline.py
+lora_manager.py
+upload_to_colab.py
+install_dependencies.py
+start_services.py
+multi_env_start.bat
+
 # OS
 .DS_Store
 Thumbs.db
