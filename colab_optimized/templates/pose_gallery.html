@@ -1,0 +1,77 @@
+<!-- ポーズ選択ギャラリー -->
+<script>
+console.log('🕺 ポーズギャラリーHTMLが読み込まれました！');
+alert('ポーズギャラリーHTMLが読み込まれました！');
+</script>
+<div id="pose-gallery-container" class="custom-gallery" role="radiogroup" aria-label="ポーズ選択">
+    <div class="gallery-item" data-value="none" role="radio" aria-checked="false" tabindex="0" onclick="console.log('Pose None clicked!', this.dataset.value)">
+        <img src="processed_poses/0001.png" alt="なし - ポーズなし" loading="lazy">
+        <h4>なし</h4>
+        <p>ポーズなし<br>プロンプトに従って生成</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0001" role="radio" aria-checked="false" tabindex="0" onclick="console.log('Pose 0001 clicked!', this.dataset.value)">
+        <img src="processed_poses/0001.png" alt="ポーズ 0001" loading="lazy">
+        <h4>ポーズ 0001</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0002" role="radio" aria-checked="false" tabindex="0" onclick="console.log('Pose 0002 clicked!', this.dataset.value)">
+        <img src="processed_poses/0002.png" alt="ポーズ 0002" loading="lazy">
+        <h4>ポーズ 0002</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0003" role="radio" aria-checked="false" tabindex="0">
+        <img src="processed_poses/0003.png" alt="ポーズ 0003" loading="lazy">
+        <h4>ポーズ 0003</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0004" role="radio" aria-checked="false" tabindex="0">
+        <img src="processed_poses/0004.png" alt="ポーズ 0004" loading="lazy">
+        <h4>ポーズ 0004</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0005" role="radio" aria-checked="false" tabindex="0">
+        <img src="processed_poses/0005.png" alt="ポーズ 0005" loading="lazy">
+        <h4>ポーズ 0005</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0006" role="radio" aria-checked="false" tabindex="0">
+        <img src="processed_poses/0006.png" alt="ポーズ 0006" loading="lazy">
+        <h4>ポーズ 0006</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0007" role="radio" aria-checked="false" tabindex="0">
+        <img src="processed_poses/0007.png" alt="ポーズ 0007" loading="lazy">
+        <h4>ポーズ 0007</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0008" role="radio" aria-checked="false" tabindex="0">
+        <img src="processed_poses/0008.png" alt="ポーズ 0008" loading="lazy">
+        <h4>ポーズ 0008</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0009" role="radio" aria-checked="false" tabindex="0">
+        <img src="processed_poses/0009.png" alt="ポーズ 0009" loading="lazy">
+        <h4>ポーズ 0009</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pose_0010" role="radio" aria-checked="false" tabindex="0">
+        <img src="processed_poses/0010.png" alt="ポーズ 0010" loading="lazy">
+        <h4>ポーズ 0010</h4>
+        <p>基本ポーズ</p>
+    </div>
+    
+    <!-- 注意: 実際の実装では、動的にポーズ画像を生成する必要があります -->
+    <!-- ここでは最初の10個のポーズのみ表示しています -->
+</div>
+
+<!-- 隠しRadioコンポーネントはmain.pyで作成される -->

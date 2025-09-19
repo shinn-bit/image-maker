@@ -1,0 +1,38 @@
+<!-- LoRA選択ギャラリー -->
+<script>
+console.log('🎨 LoRAギャラリーHTMLが読み込まれました！');
+alert('LoRAギャラリーHTMLが読み込まれました！');
+</script>
+<div id="lora-gallery-container" class="custom-gallery" role="radiogroup" aria-label="LoRAスタイル選択">
+    <div class="gallery-item" data-value="none" role="radio" aria-checked="false" tabindex="0" onclick="console.log('LoRA None clicked!', this.dataset.value)">
+        <img src="lora_references/none.png" alt="None - デフォルトスタイル" loading="lazy">
+        <h4>None</h4>
+        <p>デフォルトスタイル<br>標準的なイラスト生成</p>
+    </div>
+    
+    <div class="gallery-item" data-value="vector" role="radio" aria-checked="false" tabindex="0" onclick="console.log('LoRA Vector clicked!', this.dataset.value)">
+        <img src="lora_references/vector.png" alt="Vector - フラットベクターイラスト" loading="lazy">
+        <h4>Vector</h4>
+        <p>フラットベクターイラスト<br>ミニマル、太い色、影なし</p>
+    </div>
+    
+    <div class="gallery-item" data-value="ink" role="radio" aria-checked="false" tabindex="0" onclick="console.log('LoRA Ink clicked!', this.dataset.value)">
+        <img src="lora_references/ink.png" alt="Ink - モノクロ線画" loading="lazy">
+        <h4>Ink</h4>
+        <p>モノクロ線画<br>インク画風、輪郭線、影なし</p>
+    </div>
+    
+    <div class="gallery-item" data-value="pastel" role="radio" aria-checked="false" tabindex="0" onclick="console.log('LoRA Pastel clicked!', this.dataset.value)">
+        <img src="lora_references/pastel.png" alt="Pastel - パステルイラスト" loading="lazy">
+        <h4>Pastel</h4>
+        <p>パステルイラスト<br>太い黒線、柔らかい色、軽い影</p>
+    </div>
+    
+    <div class="gallery-item" data-value="clay" role="radio" aria-checked="false" tabindex="0" onclick="console.log('LoRA Clay clicked!', this.dataset.value)">
+        <img src="lora_references/clay.png" alt="Clay - 3Dクレイ風" loading="lazy">
+        <h4>Clay</h4>
+        <p>3Dクレイ風<br>プラスチシン質感、丸みのある形状</p>
+    </div>
+</div>
+
+<!-- 隠しRadioコンポーネントはmain.pyで作成される -->

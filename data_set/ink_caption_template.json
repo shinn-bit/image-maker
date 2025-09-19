@@ -1,0 +1,11 @@
+{
+  "subject": "ここに人物の基本説明を書く（例: elderly man, young woman, child）",
+  "pose": "ここにポーズや向きを書く（例: standing, sitting, profile view, front view）",
+  "expression": "ここに表情を書く（例: gentle smile, serious expression, contemplative mood）",
+  "clothing": "ここに服装を書く（例: wearing a suit, traditional clothing, casual attire）",
+  "accessories": "ここにアクセサリーを書く（例: with glasses, wearing a hat, holding a bag）",
+  "ink_style": "ここにインク技法の詳細を書く（例: sumi-e style, flowing brush strokes, calligraphic elements）",
+  "composition": "ここに構図を書く（例: centered, isolated figure, minimalist composition）",
+  "background": "ここに背景を書く（例: pure white background, solid white background, transparent background）",
+  "quality": "ここに品質やスタイルを書く（例: black and white sketch, line art, detailed illustration）"
+}

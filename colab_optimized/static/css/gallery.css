@@ -1,0 +1,164 @@
+/* カスタムギャラリーのスタイル */
+.custom-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    margin: 10px 0;
+}
+
+.gallery-item {
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    user-select: none;
+}
+
+.gallery-item:hover {
+    border-color: #007bff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.gallery-item.selected {
+    border-color: #28a745;
+    background-color: #d4edda;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-item h4 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.gallery-item p {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+    line-height: 1.3;
+}
+
+/* スクロールバーのスタイリング */
+.custom-gallery::-webkit-scrollbar {
+    width: 8px;
+}
+
+.custom-gallery::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.custom-gallery::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.custom-gallery::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* アクセシビリティ */
+.gallery-item:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+.gallery-item[aria-selected="true"] {
+    border-color: #28a745;
+    background-color: #d4edda;
+}
+
+/* レスポンシブデザイン */
+@media (max-width: 768px) {
+    .custom-gallery {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 15px;
+    }
+    
+    .gallery-item {
+        padding: 10px;
+    }
+    
+    .gallery-item img {
+        height: 80px;
+    }
+}
+
+/* ローディング状態 */
+.gallery-item.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.gallery-item.loading::after {
+    content: "読み込み中...";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.8);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* アニメーション */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.gallery-item {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* 選択時のアニメーション */
+@keyframes selectPulse {
+    0% {
+        box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+    }
+    50% {
+        box-shadow: 0 4px 20px rgba(40, 167, 69, 0.5);
+    }
+    100% {
+        box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+    }
+}
+
+.gallery-item.selected {
+    animation: selectPulse 0.6s ease-in-out;
+}

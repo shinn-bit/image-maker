@@ -1,0 +1,14 @@
+# Google Colab用依存関係
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.20.0
+xformers>=0.0.20
+gradio>=3.40.0
+pillow>=9.5.0
+numpy>=1.24.0
+psutil>=5.9.0
+safetensors>=0.3.0
+huggingface-hub>=0.16.0

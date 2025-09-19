@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>シンプルテスト</title>
+</head>
+<body>
+    <h1>JavaScriptテスト</h1>
+    <div id="test-container">
+        <button onclick="testClick()">クリックテスト</button>
+    </div>
+    
+    <script>
+        console.log('🚀 シンプルテストのJavaScriptが読み込まれました！');
+        alert('シンプルテストのJavaScriptが読み込まれました！');
+        
+        function testClick() {
+            console.log('🎯 ボタンがクリックされました！');
+            alert('ボタンがクリックされました！');
+        }
+        
+        // ページ読み込み完了時に実行
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('📄 DOM読み込み完了');
+            alert('DOM読み込み完了');
+        });
+    </script>
+</body>
+</html>

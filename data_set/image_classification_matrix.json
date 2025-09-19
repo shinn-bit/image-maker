@@ -1,0 +1,462 @@
+{
+  "image_classifications": {
+    "1": {
+      "clothing": "formal.suit",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "glasses",
+      "face_detail": "detailed",
+      "notes": "elderly man,formal man, formal suit wrinkled face, hands in pockets, sophisticated look"
+    },
+    "2": {
+      "clothing": "formal.suit",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "formal woman, simple clothing, crossing arms, black jacket"
+    },
+    "3": {
+      "clothing": "formal.suit",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "formal man, formal suit, smiling, hands in pants pockets"
+    },
+    "4": {
+      "clothing": "formal.suit",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "hidden",
+      "notes": "formal man, formal suit, without eyes, has eye blow"
+    },
+    "5": {
+      "clothing": "formal.suit",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "formal man, formal suit, wrinkled face "
+    },
+    "6": {
+      "clothing": "formal.suit",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "formal man,formal suit, with tie"
+    },
+    "7": {
+      "clothing": "formal.suit",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "hidden",
+      "notes": "formal man, formal suit"
+    },
+    "8": {
+      "clothing": "formal.business",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "formal woman,business attire black hair"
+    },
+    "9": {
+      "clothing": "formal.business",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "formal woman, business attire"
+    },
+    "10": {
+      "clothing": "formal.business",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "formal woman, business attire, crossing arms"
+    },
+    "11": {
+      "clothing": "casual.casual",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual man, casual cloyhes, hands in pants pockets"
+    },
+    "12": {
+      "clothing": "casual.street",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "young person, street fashion, smiling"
+    },
+    "13": {
+      "clothing": "casual.casual",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual person, formal suit, confident pose"
+    },
+    "14": {
+      "clothing": "casual.casual",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "sitting",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual person, casual clothes, simple clothes, hands in pants pockets"
+    },
+    "15": {
+      "clothing": "casual.casual",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "casual woman, casual clothes, hands in pants pockets"
+    },
+    "16": {
+      "clothing": "casual.casual",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "glasses",
+      "face_detail": "hidden",
+      "notes": "casual woman, smiling, with glasses"
+    },
+    "17": {
+      "clothing": "casual.casual",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual man,young man, casual clothes, simple cloyhes"
+    },
+    "18": {
+      "clothing": "casual.casual",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual woman, casual clothes, smiling"
+    },
+    "19": {
+      "clothing": "casual.casual",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "glasses",
+      "face_detail": "mininmal",
+      "notes": "casual man, standing pose, with glasses, smiling"
+    },
+    "20": {
+      "clothing": "casual.casual",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "casual man, casual clothes, hands in pants pockets, smiling"
+    },
+    "21": {
+      "clothing": "casual.street",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "glasses",
+      "face_detail": "minimal",
+      "notes": "casual man, street fashion, glasses"
+    },
+    "22": {
+      "clothing": "casual.street",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "hat",
+      "face_detail": "hidden",
+      "notes": "casual man, street fashion, urban style, cap hat"
+    },
+    "23": {
+      "clothing": "casual.street",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "hat",
+      "face_detail": "minimal",
+      "notes": "casual boy, street fasion, cap hat, side veiw"
+    },
+    "24": {
+      "clothing": "casual.street",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "glasses",
+      "face_detail": "hidden",
+      "notes": "casual woman, street fasion, glasses"
+    },
+    "25": {
+      "clothing": "casual.casual",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "casual woman, street fashion"
+    },
+    "26": {
+      "clothing": "casual.street",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "glasses",
+      "face_detail": "minimal",
+      "notes": "casual boy, street fashion, glasses"
+    },
+    "27": {
+      "clothing": "casual.street",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "hat",
+      "face_detail": "minimal",
+      "notes": "casual boy, street fashion, cap hat"
+    },
+    "28": {
+      "clothing": "casual.street",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "hat, bag",
+      "face_detail": "minimal",
+      "notes": "casual girl, street fashion, trendy hat, urban style, bag"
+    },
+    "29": {
+      "clothing": "casual.street",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "hat, glasses",
+      "face_detail": "minimal",
+      "notes": "casual girl, street fashion, cap hat, glasses"
+    },
+    "30": {
+      "clothing": "casual.street",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "hat, glasses",
+      "face_detail": "minimal",
+      "notes": "casual person, street fashion, cap hat, glasses"
+    },
+    "31": {
+      "clothing": "formal.suit",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "glasses",
+      "face_detail": "minimal",
+      "notes": "suit man, formal suit, glasses, graceful standing pose"
+    },
+    "32": {
+      "clothing": "formal.suit",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "glasses",
+      "face_detail": "minimal",
+      "notes": "suit man, formal suit, glasses, graceful standing pose"
+    },
+    "33": {
+      "clothing": "formal.suit",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "bag",
+      "face_detail": "hidden",
+      "notes": "elegant woman, long coat, bag"
+    },
+    "34": {
+      "clothing": "casual.casual",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "casual man, casual clothes, has beard"
+    },
+    "35": {
+      "clothing": "formal.suit",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "suit man, formal suit, sophisticated look"
+    },
+    "36": {
+      "clothing": "casual.suit",
+      "art_style": "line_art",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "formal man, formal suit, sophisticated look"
+    },
+    "37": {
+      "clothing": "formal.dress",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "hidden",
+      "notes": "elegant woman, formal woman, formal dress, sophisticated look"
+    },
+    "38": {
+      "clothing": "formal.suit",
+      "art_style": "stamp",
+      "composition": "upper_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "formal man, formal suit"
+    },
+    "39": {
+      "clothing": "formal.dress",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "hidden",
+      "notes": "elegant woman, formal dress, graceful standing pose"
+    },
+    "40": {
+      "clothing": "formal.dress",
+      "art_style": "line_art",
+      "composition": "full_body",
+      "pose": "standing",
+      "accessory": "none",
+      "face_detail": "hidden",
+      "notes": "elegant woman, formal dress, graceful standing pose"
+    },
+    "41": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual woman, sports wear, energetic running pose, side view"
+    },
+    "42": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual woman, sports wear, energetic running pose, side view"
+    },
+    "43": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual woman, sports wear, energetic running pose, side view"
+    },
+    "44": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "hidden",
+      "notes": "casual woman, sports wear, energetic running pose, side view"
+    },
+    "45": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual boy, sports wear, energetic running pose, side view, smiling"
+    },
+    "46": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "casual boy, sports wear, energetic running pose, side view, smliing"
+    },
+    "47": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "casual boy, sports wear, energetic running pose, side view, smiling"
+    },
+    "48": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual man, sports wear, energetic running pose, side view, smiling, has beard"
+    },
+    "49": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "detailed",
+      "notes": "casual boy, sports wear, energetic running pose, side view, smiling"
+    },
+    "50": {
+      "clothing": "casual.sport",
+      "art_style": "stamp",
+      "composition": "full_body",
+      "pose": "running",
+      "accessory": "none",
+      "face_detail": "minimal",
+      "notes": "casual man, sports wear, energetic running pose, side view, smiling, has beard"
+    }
+  },
+  "template": {
+    "clothing": "formal.suit|casual.casual|formal.dress|casual.street|casual.sport",
+    "art_style": "line_art|stamp|engraving",
+    "composition": "full_body|upper_body",
+    "pose": "standing|running|sitting|walking",
+    "accessory": "none|hat|glasses|bag",
+    "face_detail": "detailed|minimal|hidden"
+  }
+}

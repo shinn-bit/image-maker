@@ -1,0 +1,13 @@
+torch
+diffusers
+transformers
+accelerate
+gradio
+Pillow
+requests
+fastapi
+uvicorn
+pydantic
+numpy
+scikit-learn
+opencv-python
