@@ -58,6 +58,9 @@ temp/
 colab_package_optimized/
 *.zip
 
+# LoRA models (separate repository)
+lora_models/
+
 # Training data (large datasets)
 data_set/
 dataset_cache/
