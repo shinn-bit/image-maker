@@ -15,12 +15,12 @@ Stable Diffusion + LoRA + ControlNet を使用した高品質なAI画像生成�
 ### 1. ファイルのダウンロード
 
 #### パッケージファイル
-[![Download](https://img.shields.io/badge/Download-colab_package_optimized.zip-blue?style=for-the-badge&logo=github)](https://github.com/suke-ai864/image-maker/releases/latest/download/colab_package_optimized.zip)
+[![Download](https://img.shields.io/badge/Download-colab_package_optimized.zip-blue?style=for-the-badge&logo=github)](https://github.com/suke-ai864/image-maker/releases/latest)
 
 #### Colabノートブック
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/suke-ai864/image-maker/blob/main/AI_Image_Generator_Colab.ipynb)
 
-[![Download](https://img.shields.io/badge/Download-AI_Image_Generator_Colab.ipynb-green?style=for-the-badge&logo=jupyter)](https://github.com/suke-ai864/image-maker/releases/latest/download/AI_Image_Generator_Colab.ipynb)
+[![Download](https://img.shields.io/badge/Download-AI_Image_Generator_Colab.ipynb-green?style=for-the-badge&logo=jupyter)](https://raw.githubusercontent.com/suke-ai864/image-maker/main/AI_Image_Generator_Colab.ipynb)
 
 ### 2. Google Colabで実行
 
@@ -33,7 +33,7 @@ Stable Diffusion + LoRA + ControlNet を使用した高品質なAI画像生成�
 1. **Google Colab** を開く
 2. **ファイル** → **アップロード** で `colab_package_optimized.zip` をアップロード
 3. **ZIPファイルを解凍**
-4. **`colab_notebook.ipynb`** を開いて実行
+4. **`AI_Image_Generator_Colab.ipynb`** を開いて実行
 
 ```python
 # セル1: 依存関係のインストール
