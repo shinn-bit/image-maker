@@ -45,7 +45,7 @@ Stable Diffusion + LoRA + ControlNet を使用した高品質なAI画像生成�
 # セル3: アプリケーション起動
 !python main.py
 ```
-
+https://youtu.be/4aTIpA36fkU
 ## 📖 使用方法
 
 ### 基本的な画像生成
